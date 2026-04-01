@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saadi ❤️ Rijja Proposal</title>
+<style>
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #ffe6f0, #fff);
+    text-align: center;
+    padding: 50px;
+    color: #333;
+  }
+  h1 {
+    color: #e91e63;
+    font-size: 3em;
+    margin-bottom: 20px;
+  }
+  p {
+    font-size: 1.2em;
+    margin-bottom: 40px;
+  }
+  button {
+    padding: 15px 35px;
+    font-size: 1.2em;
+    margin: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  #yesBtn {
+    background-color: #ff4081;
+    color: white;
+  }
+  #noBtn {
+    background-color: #ccc;
+  }
+  #noBtn:hover {
+    background-color: #ff9999;
+  }
+</style>
+</head>
+<body>
+
+<h1>Saadi ❤️ Rijja</h1>
+<p>Rijja, Saadi has something very special to ask you...</p>
+
+<button id="yesBtn">Yes</button>
+<button id="noBtn">No</button>
+
+<script>
+const yesBtn = document.getElementById('yesBtn');
+const noBtn = document.getElementById('noBtn');
+
+// If Rijja clicks YES
+yesBtn.addEventListener('click', () => {
+    document.body.innerHTML = `
+        <h1>💍 Congratulations! 💍</h1>
+        <p>Rijja said YES! 🎉</p>
+        <p>Saadi and Rijja are now officially <strong>married online!</strong> 🕌❤️</p>
+        <p>May your love shine forever!</p>
+    `;
+});
+
+// Playful trick: the NO button moves around
+noBtn.addEventListener('mouseover', () => {
+    const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+    const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+    noBtn.style.position = 'absolute';
+    noBtn.style.left = x + 'px';
+    noBtn.style.top = y + 'px';
+});
+</script>
+
+</body>
+</html>
